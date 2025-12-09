@@ -9,8 +9,6 @@
 
 - 🌱 I’m currently learning **data science in python**
 
-- 👯 I’m looking to collaborate on [Seva-Lanka Project](https://github.com/SeVaLanka)
-
 - 📫 How to reach me **nethminijayasekara0617@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
