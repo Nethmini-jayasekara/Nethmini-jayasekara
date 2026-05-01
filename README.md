@@ -1,22 +1,30 @@
-<h1 align="center">Hi 👋, I'm Nethmini Jayasekara</h1>
-<h3 align="center">💻 Full-Stack Developer | 🚀 Building Scalable & Modern Web Apps</h3>
-
+<!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nethmini-jayasekara&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=200&section=header&text=Nethmini%20Jayasekara&fontSize=35&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+<!-- TYPING EFFECT -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F2FE&center=true&vCenter=true&lines=Full+Stack+Developer;Data+Science+Learner;Building+Cool+Things+🚀;Always+Learning+New+Tech" />
 </p>
 
 ---
 
 ### 👩‍💻 About Me
 
-- 🔭 Currently working on  
+<img align="right" height="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 🔭 Working on  
   👉 <a href="https://github.com/Nethmini-jayasekara/marathon-data-analysis">Marathon Data Analysis</a>
 
-- 🌱 Currently learning  
-  👉 **Data Science & Analytics**
+- 🌱 Learning  
+  👉 **Data Science & Machine Learning**
 
-- 📫 Reach me at  
-  👉 **nethminijayasekara0617@gmail.com**
+- 💡 Passionate about  
+  👉 Building scalable & user-friendly applications
+
+- 📫 Email me  
+  👉 <a href="mailto:nethminijayasekara0617@gmail.com">nethminijayasekara0617@gmail.com</a>
 
 ---
 
@@ -24,34 +32,32 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nethmini0617/">
-    <img src="https://img.shields.io/badge/LinkedIn-Nethmini-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:nethminijayasekara0617@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20Talk-red?style=for-the-badge&logo=gmail" />
   </a>
 </p>
 
 ---
 
-### 🛠️ Tech Stack
+### 🚀 Tech Stack
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=android,c,css,dotnet,figma,flutter,git,html,java,js,mysql,postgres,nextjs,postman,python,react,tailwind" />
-
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,flutter,java,python,dotnet,mysql,postgres,git,figma" />
 </p>
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nethmini-jayasekara&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nethmini-jayasekara&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=nethmini-jayasekara&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nethmini-jayasekara&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nethmini-jayasekara&layout=compact&theme=tokyonight" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nethmini-jayasekara&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -59,13 +65,20 @@
 ### 🏆 Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nethmini-jayasekara&theme=algolia&no-frame=true&margin-w=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=nethmini-jayasekara&theme=radical&no-frame=true&row=1&column=6" />
 </p>
 
 ---
 
-### ✨ Fun Touch
+### 💫 Quote I Live By
 
 <p align="center">
-  🚀 Always learning, always building, always improving.
+  <i>"Code. Learn. Build. Repeat."</i>
+</p>
+
+---
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=120&section=footer"/>
 </p>
