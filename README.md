@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on [Marathon-data-Analysis](https://github.com/Nethmini-jayasekara/marathon-data-analysis)
 
-- 🌱 I’m currently learning **data science in python**
+- 🌱 I’m currently learning **data science**
 
 - 📫 How to reach me **nethminijayasekara0617@gmail.com**
 
