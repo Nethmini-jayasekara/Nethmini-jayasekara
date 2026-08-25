@@ -7,104 +7,93 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Engineering-6c5fa0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data-Science%20%26%20ML-a78bda?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships-c4aff0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Full%20Stack-6c5fa0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data%20Science-a78bda?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-c4aff0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Open%20to%20Internships-6c5fa0?style=for-the-badge"/>
 </p>
-
-<br/>
 
 ---
 
-## ✨ `developer profile`
+## ✨ `about me`
 
-<img align="right" alt="coding girl" width="260" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
+<img align="right" width="250" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
 
-### 👩‍💻 About Me
+👩‍💻 **Full Stack Developer** passionate about building scalable and maintainable applications.
 
-- Passionate about creating **scalable and maintainable systems**
-- Interested in **Data Science, Machine Learning, and intelligent systems**
-- Love combining **software engineering + data-driven thinking**
-- Focused on building projects with **real-world impact**
-- Constantly learning and improving through hands-on development
+🧠 Exploring **Data Science and Machine Learning**.
+
+💡 Interested in combining **software engineering with data-driven solutions**.
+
+🚀 I enjoy turning ideas into practical, real-world projects.
+
+📚 Always learning, experimenting, and improving.
 
 <br clear="right"/>
 
 ---
 
-## ⚒️ `languages used`
+## 💻 `languages`
 
 <p align="center">
-  <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nethmini-jayasekara&layout=donut&theme=dark&hide_border=true&title_color=c4aff0&text_color=a78bda&bg_color=0d0d14"
-  alt="Most used programming languages"
-/>
-</p>
 
-<p align="center">
-  <sub>My most used programming languages across GitHub projects</sub>
-</p>
+<img src="https://img.shields.io/badge/Python-0d0d14?style=for-the-badge&logo=python&logoColor=A78BDA"/>
+<img src="https://img.shields.io/badge/JavaScript-0d0d14?style=for-the-badge&logo=javascript&logoColor=C4AFF0"/>
+<img src="https://img.shields.io/badge/TypeScript-0d0d14?style=for-the-badge&logo=typescript&logoColor=A78BDA"/>
+<img src="https://img.shields.io/badge/Java-0d0d14?style=for-the-badge&logo=openjdk&logoColor=C4AFF0"/>
+<img src="https://img.shields.io/badge/C%23-0d0d14?style=for-the-badge&logo=csharp&logoColor=A78BDA"/>
+<img src="https://img.shields.io/badge/HTML5-0d0d14?style=for-the-badge&logo=html5&logoColor=C4AFF0"/>
+<img src="https://img.shields.io/badge/CSS3-0d0d14?style=for-the-badge&logo=css3&logoColor=A78BDA"/>
 
-<br/>
+</p>
 
 ---
 
-## 🛠️ `tech stack`
+## ⚒️ `technologies`
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,dotnet,mysql,postgres,mongodb,git,github,figma&theme=dark" />
 </p>
 
 <p align="center">
-  <sub>Frontend · Backend · Databases · Development Tools · Design</sub>
+  <sub>Frontend · Backend · Databases · Tools · UI/UX</sub>
 </p>
-
-<br/>
 
 ---
 
-## 📊 `github statistics`
+## 🧩 `what I build`
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Nethmini-jayasekara&show_icons=true&theme=dark&hide_border=true&title_color=c4aff0&icon_color=a78bda&text_color=a78bda&bg_color=0d0d14"
-    height="170"
-  />
+<table align="center">
+<tr>
+<td align="center" width="250">
 
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=Nethmini-jayasekara&theme=dark&hide_border=true&background=0d0d14&ring=c4aff0&fire=a78bda&currStreakLabel=c4aff0"
-    height="170"
-  />
-</p>
+### 🌐
+### Web Applications
 
-<br/>
+Modern and scalable full-stack applications.
 
----
+</td>
 
-## 🌐 `connect with me`
+<td align="center" width="250">
 
-<p align="center">
+### 📊
+### Data Projects
 
-<a href="https://github.com/Nethmini-jayasekara">
-  <img src="https://img.shields.io/badge/GitHub-0d0d14?style=for-the-badge&logo=github&logoColor=c4aff0"/>
-</a>
+Data analysis, visualization, and ML experiments.
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-  <img src="https://img.shields.io/badge/LinkedIn-0d0d14?style=for-the-badge&logo=linkedin&logoColor=c4aff0"/>
-</a>
+</td>
 
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-0d0d14?style=for-the-badge&logo=gmail&logoColor=c4aff0"/>
-</a>
+<td align="center" width="250">
 
-</p>
+### ⚙️
+### Backend Systems
 
-<br/>
+APIs, databases, and maintainable architectures.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d14,50:2a1f4e,100:0d0d14&height=120&section=footer"/>
-</p>
+</td>
+</tr>
+</table>
