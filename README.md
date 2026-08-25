@@ -39,8 +39,8 @@
 ## ⚒️ `languages used`
 
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=donut&theme=dark&hide_border=true&title_color=c4aff0&text_color=a78bda&bg_color=0d0d14"
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nethmini-jayasekara&layout=donut&theme=dark&hide_border=true&title_color=c4aff0&text_color=a78bda&bg_color=0d0d14"
     alt="Most used programming languages"
   />
 </p>
@@ -70,12 +70,13 @@
 ## 📊 `github statistics`
 
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark&hide_border=true&title_color=c4aff0&icon_color=a78bda&text_color=a78bda&bg_color=0d0d14"
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Nethmini-jayasekara&show_icons=true&theme=dark&hide_border=true&title_color=c4aff0&icon_color=a78bda&text_color=a78bda&bg_color=0d0d14"
     height="170"
   />
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=0d0d14&ring=c4aff0&fire=a78bda&currStreakLabel=c4aff0"
+
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=Nethmini-jayasekara&theme=dark&hide_border=true&background=0d0d14&ring=c4aff0&fire=a78bda&currStreakLabel=c4aff0"
     height="170"
   />
 </p>
@@ -88,7 +89,7 @@
 
 <p align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/Nethmini-jayasekara">
   <img src="https://img.shields.io/badge/GitHub-0d0d14?style=for-the-badge&logo=github&logoColor=c4aff0"/>
 </a>
 
