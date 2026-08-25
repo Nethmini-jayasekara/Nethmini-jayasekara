@@ -40,9 +40,9 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nethmini-jayasekara&layout=donut&theme=dark&hide_border=true&title_color=c4aff0&text_color=a78bda&bg_color=0d0d14"
-    alt="Most used programming languages"
-  />
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nethmini-jayasekara&layout=donut&theme=dark&hide_border=true&title_color=c4aff0&text_color=a78bda&bg_color=0d0d14"
+  alt="Most used programming languages"
+/>
 </p>
 
 <p align="center">
